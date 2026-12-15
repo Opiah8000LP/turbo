@@ -1,0 +1,874 @@
+{
+ "app": "lyricforge",
+ "project": {
+  "version": 2,
+  "title": "Dead Inside - АДЛИН",
+  "aspect": "16:9",
+  "exportHeight": 1080,
+  "silentLength": 180,
+  "style": {
+   "font": "Figtree",
+   "weight": 800,
+   "size": 110,
+   "lineHeight": 1.15,
+   "lineGap": 0.35,
+   "uppercase": false,
+   "align": "left",
+   "color": "#ffffff",
+   "unsungBrightness": 0.28,
+   "otherLinesOpacity": 0.45,
+   "blurInactive": true,
+   "blurStep": 1.2,
+   "blurMax": 6,
+   "activeLinePosition": 0.4,
+   "lift": 0.04,
+   "glow": 0.3,
+   "showInterludes": true,
+   "interludeMinGap": 4,
+   "defaultEffects": [
+    "sweep"
+   ]
+  },
+  "background": {
+   "type": "dynamic",
+   "color": "#121212",
+   "color2": "#1ed760",
+   "angle": 135,
+   "speed": 1,
+   "blur": 20,
+   "dim": 0.35,
+   "imageName": "",
+   "blobColors": [
+    "#1ed760",
+    "#7c3aed",
+    "#2563eb",
+    "#db2777"
+   ]
+  },
+  "customFonts": [],
+  "lines": [
+   {
+    "words": [
+     {
+      "text": "О-о-о",
+      "joined": false,
+      "start": 0.622,
+      "end": 2.747,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "Каждый",
+      "joined": false,
+      "start": 2.509,
+      "end": 2.995,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "день",
+      "joined": false,
+      "start": 2.995,
+      "end": 3.23,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "на",
+      "joined": false,
+      "start": 3.23,
+      "end": 3.457,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "своей",
+      "joined": false,
+      "start": 3.457,
+      "end": 3.65,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "волне",
+      "joined": false,
+      "start": 3.65,
+      "end": 3.956,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "\"Dead",
+      "joined": false,
+      "start": 4.411,
+      "end": 4.651,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "inside\"",
+      "joined": false,
+      "start": 4.651,
+      "end": 5.051,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "сидит",
+      "joined": false,
+      "start": 5.051,
+      "end": 5.583,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "во",
+      "joined": false,
+      "start": 5.583,
+      "end": 5.783,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "мне",
+      "joined": false,
+      "start": 5.942,
+      "end": 6.246,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "Как",
+      "joined": false,
+      "start": 6.306,
+      "end": 6.431,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "его",
+      "joined": false,
+      "start": 6.431,
+      "end": 6.546,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "выгнать,",
+      "joined": false,
+      "start": 6.546,
+      "end": 7.243,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "чё",
+      "joined": false,
+      "start": 7.243,
+      "end": 7.449,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "за",
+      "joined": false,
+      "start": 7.449,
+      "end": 7.709,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "бред?",
+      "joined": false,
+      "start": 7.709,
+      "end": 8.009,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "О-о-о",
+      "joined": false,
+      "start": 8.182,
+      "end": 10.007,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "Сижу",
+      "joined": false,
+      "start": 10.084,
+      "end": 10.435,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "среди",
+      "joined": false,
+      "start": 10.435,
+      "end": 10.788,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "четырёх",
+      "joined": false,
+      "start": 10.788,
+      "end": 11.498,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "стен",
+      "joined": false,
+      "start": 11.498,
+      "end": 11.684,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "Уже",
+      "joined": false,
+      "start": 11.957,
+      "end": 12.443,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "неважно,",
+      "joined": false,
+      "start": 12.443,
+      "end": 12.926,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "где",
+      "joined": false,
+      "start": 12.926,
+      "end": 13.235,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "и",
+      "joined": false,
+      "start": 13.235,
+      "end": 13.286,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "с",
+      "joined": false,
+      "start": 13.286,
+      "end": 13.376,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "кем",
+      "joined": false,
+      "start": 13.376,
+      "end": 13.801,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "Ты",
+      "joined": false,
+      "start": 13.865,
+      "end": 14.007,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "ушла",
+      "joined": false,
+      "start": 14.007,
+      "end": 14.328,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "—",
+      "joined": false,
+      "start": 14.328,
+      "end": 14.545,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "ушли",
+      "joined": false,
+      "start": 14.545,
+      "end": 14.789,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "проблемы",
+      "joined": false,
+      "start": 14.789,
+      "end": 15.741,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "О-о-о",
+      "joined": false,
+      "start": 15.758,
+      "end": 17.64,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "Каждый",
+      "joined": false,
+      "start": 17.492,
+      "end": 17.842,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "день",
+      "joined": false,
+      "start": 17.842,
+      "end": 18.25,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "на",
+      "joined": false,
+      "start": 18.25,
+      "end": 18.462,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "своей",
+      "joined": false,
+      "start": 18.462,
+      "end": 18.803,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "волне",
+      "joined": false,
+      "start": 18.803,
+      "end": 19.443,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "\"Dead",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "inside\"",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "сидит",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "во",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "мне",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "Как",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "его",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "выгнать,",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "чё",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "за",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "бред?",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "О-о-о",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "Сижу",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "среди",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "четырёх",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "стен",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "Уже",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "неважно,",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "где",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "и",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "с",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "кем",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   },
+   {
+    "words": [
+     {
+      "text": "Ты",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "ушла",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "—",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "ушли",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     },
+     {
+      "text": "проблемы",
+      "joined": false,
+      "start": null,
+      "end": null,
+      "effects": [
+       "sweep"
+      ],
+      "intensity": 1,
+      "attack": 0.28
+     }
+    ],
+    "background": false,
+    "align": ""
+   }
+  ]
+ }
+}
