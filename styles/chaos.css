@@ -1,0 +1,181 @@
+/* The loud layer: live backdrop, collage, torn panels, broken type, hard cuts. */
+.backdrop { position: fixed; inset: 0; z-index: -3; width: 100%; height: 100%; pointer-events: none; }
+/* The shader sits behind everything, so the page colour moves to the root. */
+body, body[data-page] { background: transparent; }
+html { background: var(--chalk); }
+html:has(body[data-page='about']) { background: var(--acid); }
+html:has(body[data-page='interests']) { background: var(--ultra); }
+html:has(body[data-page='memories']) { background: var(--lilac); }
+html:has(body[data-page='music']) { background: #16141e; }
+html:has(body[data-page='creations']), html:has(body[data-page='interact']) { background: var(--ink); }
+body { cursor: url('../assets/icons/pointer.png') 0 0, auto; isolation: isolate; }
+
+/* Curved-tube corners over the whole screen. */
+body::before { content: ''; position: fixed; inset: 0; z-index: 58; pointer-events: none; border-radius: 3.5% / 6%; box-shadow: 0 0 0 40px #000, inset 0 0 70px rgb(0 0 0 / .45); }
+
+/* ---- collage ---- */
+.collage { overflow: clip; pointer-events: none; user-select: none; }
+.collage-back { position: absolute; left: 0; top: 0; width: 100%; z-index: -2; }
+.collage-front { position: fixed; inset: 0; z-index: 2; }
+.bit { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); width: calc(var(--w) * 1vw); rotate: var(--r); animation-delay: var(--delay); }
+.bit img { display: block; width: 100%; }
+.bit-image img { filter: drop-shadow(4px 0 0 #fff) drop-shadow(-4px 0 0 #fff) drop-shadow(0 4px 0 #fff) drop-shadow(0 -4px 0 #fff) drop-shadow(9px 9px 0 var(--ink)); }
+.bit-image img[src*='swirl'], .bit-image img[src*='crowd'], .bit-image img[src*='cursor'], .bit-image img[src*='cross'], .bit-image img[src*='burst'] { filter: none; }
+.bit img[src*='pixel'], .bit img[src*='cursor'] { image-rendering: pixelated; }
+.collage-back .bit img[src*='swirl'] { opacity: .5; }
+
+.bit-giant { width: auto; white-space: nowrap; font: 900 calc(var(--w) * 1vw / 3.4)/.8 var(--read); font-stretch: 62%; letter-spacing: -.04em; }
+.bit-giant span { display: block; position: relative; }
+.tone-outline { color: transparent; -webkit-text-stroke: 2px var(--ink); }
+.tone-white { color: #fff; text-shadow: 6px 0 0 var(--flare), -6px 0 0 var(--ultra); }
+.tone-acid.bit-giant { color: var(--acid); text-shadow: 6px 6px 0 var(--ink); }
+body[data-page='music'] .tone-outline, body[data-page='creations'] .tone-outline, body[data-page='interact'] .tone-outline { -webkit-text-stroke-color: var(--chalk); }
+
+.bit-tape { left: -8%; height: 2.4rem; overflow: hidden; background: var(--ink); color: var(--chalk); font: 900 1.45rem/2.4rem var(--read); font-stretch: 75%; white-space: pre; box-shadow: 0 6px 0 rgb(0 0 0 / .25); }
+.bit-tape div { display: flex; width: max-content; animation: run 40s linear infinite; }
+.bit-tape:nth-of-type(even) div { animation-direction: reverse; }
+.tone-acid.bit-tape { background: var(--acid); color: var(--ink); }
+.tone-flare.bit-tape { background: var(--flare); color: var(--ink); }
+.tone-white.bit-tape { background: #fff; color: var(--ultra); border-block: 3px solid var(--ink); }
+@keyframes run { to { translate: -50% 0; } }
+
+.bit-vertical { width: auto; writing-mode: vertical-rl; font: 1.6rem var(--machine); letter-spacing: .25em; background: var(--ink); color: var(--acid); padding: .6rem .15rem; }
+.bit-label { border: 2px solid var(--ink); background: rgb(238 238 232 / .9); color: var(--ink); padding: .4rem .6rem; font-family: var(--machine); box-shadow: 8px 8px 0 var(--ultra); }
+.bit-label > * { display: block; }
+.bit-label b { border-bottom: 4px solid var(--ink); font-weight: 400; font-size: 1.2rem; }
+
+.bit-orbit { aspect-ratio: 1; font: 1.3rem var(--machine); color: var(--ink); }
+.bit-orbit span { position: absolute; left: 50%; top: 0; height: 50%; transform-origin: 0 100%; rotate: var(--a); translate: -50% 0; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 5px #fff; }
+
+.move-spin { animation: spin 14s steps(84) infinite; }
+.bit-orbit.move-spin { animation-duration: 11s; }
+.move-jitter { animation: jitter .9s steps(1) infinite; }
+.move-drift { animation: drift 7s steps(21) infinite alternate; }
+.move-nudge { animation: nudge .7s steps(2) infinite alternate; }
+.move-slice img { animation: slice 3.2s steps(1) infinite; }
+@keyframes spin { to { rotate: 1turn; } }
+@keyframes jitter { 0% { translate: 0 0; } 25% { translate: 3px -2px; rotate: calc(var(--r) + 2deg); } 50% { translate: -2px 3px; } 75% { translate: -3px -1px; rotate: calc(var(--r) - 2deg); } }
+@keyframes drift { to { translate: -1.5vw 3vh; } }
+@keyframes nudge { to { translate: -14px 6px; } }
+@keyframes slice { 0%, 62% { clip-path: none; translate: 0; } 66% { clip-path: inset(12% 0 55% 0); translate: 22px 0; } 70% { clip-path: inset(58% 0 8% 0); translate: -26px 0; } 74% { clip-path: inset(30% 0 30% 0); translate: 10px 0; filter: invert(1); } 78% { clip-path: none; translate: 0; } }
+.collage .bit-image img[src*='burst'], .collage .bit-image img[src*='disc'] { scale: calc(1 + var(--hit, 0) * .14); }
+
+/* ---- broken headings ---- */
+.page-head h1, .intro-head h1 span, .map h2 { text-shadow: calc(.022em + var(--hit, 0) * .05em) 0 0 rgb(245 38 15 / .85), calc(-.022em - var(--hit, 0) * .05em) 0 0 rgb(42 31 214 / .85); }
+.page-head h1 { font-size: clamp(3.8rem, 14vw, 13rem); position: relative; line-height: .86; }
+.glitch::before, .glitch::after { content: attr(data-text) / ''; position: absolute; left: 0; top: 0; width: 100%; height: 100%; padding: inherit; pointer-events: none; opacity: 0; }
+.glitch::before { color: var(--acid); animation: glitch-a 2.8s steps(1) infinite; }
+.glitch::after { color: var(--flare); animation: glitch-b 3.7s steps(1) infinite; }
+@keyframes glitch-a { 0%, 70% { opacity: 0; } 72% { opacity: 1; clip-path: inset(8% 0 70% 0); translate: -.08em 0; } 76% { opacity: 1; clip-path: inset(62% 0 14% 0); translate: .1em 0; } 80% { opacity: 0; } }
+@keyframes glitch-b { 0%, 40% { opacity: 0; } 42% { opacity: 1; clip-path: inset(40% 0 38% 0); translate: .12em 0; } 46% { opacity: 1; clip-path: inset(76% 0 2% 0); translate: -.1em 0; } 50% { opacity: 0; } }
+
+/* ---- content becomes torn scraps, so it stays readable over the noise ---- */
+.page { isolation: auto; }
+.scrap, .who, .expect, .known, .manners, .intro-head .intro-sub,
+.personality, .curiosities, .philosophy, .verdict, .creativity,
+.taste, .artists, .influences,
+.page-thoughts .log, .margin section:not(.ideas),
+.working, .slot-2, .slot-3,
+.strip, .note-art, .note-editing, .note-web,
+.graveyard h2, .stickers { padding: 1.1rem 1.3rem; background: var(--chalk); color: var(--ink); border: 3px solid var(--ink); box-shadow: 10px 10px 0 var(--ink); }
+.who { rotate: 1.6deg; box-shadow: 10px 10px 0 var(--ultra); }
+.expect { rotate: -2deg; box-shadow: -10px 10px 0 var(--acid); }
+.known { rotate: 2.4deg; box-shadow: 10px 10px 0 var(--flare); }
+.manners { rotate: -.8deg; background: #fff; border-style: dashed; }
+.intro-head .intro-sub { display: inline-block; rotate: -1.5deg; box-shadow: 8px 8px 0 var(--acid); }
+.personality { rotate: -2deg; box-shadow: 10px 10px 0 var(--ultra); }
+.curiosities { rotate: 1.5deg; }
+.philosophy { rotate: -1.2deg; box-shadow: -12px 10px 0 var(--flare); }
+.likes { rotate: -1.5deg; }
+.dislikes { rotate: 2deg; box-shadow: 10px 10px 0 var(--flare); }
+.creativity { rotate: .8deg; }
+.page-about section:not(.composition) p, .page-about section:not(.composition) ul { background: none; }
+.verdict h2 { margin-top: -3.5rem; rotate: -4deg; }
+.taste, .artists, .influences { background: var(--ink); color: var(--chalk); border-color: var(--chalk); box-shadow: 10px 10px 0 var(--ultra); }
+.taste { rotate: -1.5deg; }
+.artists { rotate: 1deg; box-shadow: -12px 12px 0 var(--acid); color: var(--chalk); }
+.page-thoughts .log { box-shadow: 14px 14px 0 var(--ultra); }
+.margin .opinions { box-shadow: 8px 8px 0 var(--flare); }
+.working { box-shadow: 14px 14px 0 var(--flare); rotate: -.6deg; }
+.slot-1 { border: 3px solid var(--ink); box-shadow: 10px 10px 0 var(--acid); rotate: 1.5deg; }
+.strip { background: var(--ink); color: var(--chalk); border-color: var(--chalk); }
+.note-art, .note-web { rotate: -1deg; }
+.note-editing { rotate: 1.4deg; box-shadow: 10px 10px 0 var(--acid); }
+.graveyard h2 { display: inline-block; rotate: -3deg; }
+.stickers { rotate: -.5deg; box-shadow: 14px 14px 0 var(--acid); }
+.page-interests .page-head p, .page-head p { display: inline-block; background: var(--ink); color: var(--acid); padding: .1em .6em; rotate: -1deg; }
+.flyer, .composition, .counter, .desk, .cartridge, .memory-card, .inlay, .booth-censor { box-shadow: 12px 12px 0 var(--ink); }
+.cartridge, .memory-card { box-shadow: none; filter: drop-shadow(12px 12px 0 var(--flare)); }
+.desk { border: 4px solid var(--ink); box-shadow: 14px 14px 0 var(--ultra); rotate: 1deg; }
+
+/* ---- page composition, pushed harder ---- */
+.intro-lines { display: none; }
+.intro-head h1 { font-size: clamp(4rem, 17vw, 17rem); }
+.page-introduction .plate { rotate: 3deg; }
+.plate .rings { animation: spin 40s steps(240) infinite; }
+.plate-cloud { border: 6px solid var(--ink); box-shadow: 14px -14px 0 var(--acid); }
+.tower { rotate: 4deg; box-shadow: -16px 16px 0 var(--ultra); }
+.specimen > img:first-child { filter: drop-shadow(14px 0 0 rgb(245 38 15 / .7)) drop-shadow(-14px 0 0 rgb(42 31 214 / .7)); scale: calc(1.08 + var(--hit, 0) * .08); }
+.booth { rotate: -1deg; }
+.booth h2 { display: inline-block; background: var(--acid); color: var(--ink); padding: .1em .4em; }
+.booth .lyric-screen { box-shadow: -16px 16px 0 var(--ultra); }
+.flyer { border: 3px solid var(--ink); }
+.page-interests .flyer:hover, .frame:hover { rotate: 0deg; scale: 1.03; z-index: 3; }
+
+/* ---- the fixed furniture ---- */
+.deck-body { border-top: 3px solid var(--acid); }
+.deck::before { content: ''; position: absolute; right: 1.5rem; bottom: .3rem; width: 7rem; height: 1.2rem; background: url('../assets/illustrations/barcode.svg') center / cover; filter: invert(1); opacity: .35; pointer-events: none; z-index: 1; }
+.map-button img { animation: jitter 2.4s steps(1) infinite; --r: -6deg; }
+.map { background: var(--chalk) url('../assets/illustrations/swirl.png') -20vw -20vh / 70vw no-repeat; }
+.map a { border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); }
+.map li:nth-child(odd) a { rotate: -2.5deg; }
+.map li:nth-child(even) a { rotate: 2deg; box-shadow: 6px 6px 0 var(--ultra); }
+.gate { background: var(--ink) url('../assets/illustrations/mosh-a.webp') 50% 50% / cover; }
+.gate::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle, var(--ink) 0 32%, rgb(10 10 12 / .55) 62%, transparent); }
+.gate > * { z-index: 1; }
+.gate h1 { text-shadow: 8px 0 0 var(--flare), -8px 0 0 var(--ultra); animation: jitter .6s steps(1) infinite; --r: -3deg; }
+
+/* ---- hard cut ---- */
+.cut { position: fixed; inset: 0; z-index: 57; pointer-events: none; overflow: hidden; display: grid; place-items: center; }
+.cut i { position: absolute; left: -10%; width: 120%; height: 38%; background: var(--ink); animation: slam .5s steps(7) both; }
+.cut i:nth-child(1) { top: -2%; }
+.cut i:nth-child(2) { top: 33%; background: var(--acid); animation-direction: reverse; }
+.cut i:nth-child(3) { top: 68%; background: var(--ultra); }
+.cut b { position: relative; font: 900 14vw/1 var(--read); font-stretch: 62%; text-transform: uppercase; color: var(--ink); white-space: nowrap; animation: pop .5s steps(1) both; }
+@keyframes slam { 0% { translate: -100% 0; } 30%, 60% { translate: 0 0; } 100% { translate: 105% 0; } }
+@keyframes pop { 0%, 15% { opacity: 0; } 16%, 70% { opacity: 1; } 71% { opacity: 0; } }
+
+.ghost { position: fixed; z-index: 59; left: 0; top: 0; width: 22px; opacity: 0; pointer-events: none; image-rendering: pixelated; }
+
+@media (max-width: 860px) {
+  .wide-only { display: none; }
+  .bit { width: calc(var(--w) * 1.7vw); }
+  .bit-tape { width: 120%; height: 1.9rem; font-size: 1.05rem; line-height: 1.9rem; }
+  .bit-giant { font-size: calc(var(--w) * 1vw / 2.6); }
+  .verdict h2 { margin-top: -2.5rem; }
+}
+
+/* Calm and lite modes: everything holds still; lite also drops the clutter. */
+html[data-lite] .collage, html[data-lite] body::before, html[data-lite] .ghost { display: none; }
+html[data-still] .glitch::before, html[data-still] .glitch::after, html[data-still] .ghost { display: none; }
+html[data-still] .intro-head h1 span, html[data-still] .page-head h1 { text-shadow: none; }
+html[data-lite] .backdrop { display: none; }
+
+/* Headline voices: each room shouts in its own way. */
+body[data-page='about'] .page-head h1, body[data-page='interests'] .page-head h1, body[data-page='creations'] .page-head h1,
+body[data-page='memories'] .page-head h1, body[data-page='interact'] .page-head h1, body[data-page='currently'] .page-head h1 {
+  font-family: var(--read); font-weight: 900; font-stretch: 62%; text-transform: uppercase; letter-spacing: -.025em; font-size: clamp(4.2rem, 17vw, 16rem);
+}
+body[data-page='about'] .page-head h1 { display: inline-block; background: var(--ink); color: var(--acid); padding: 0 .08em; rotate: -3deg; }
+body[data-page='interests'] .page-head h1 { color: var(--chalk); -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill; }
+body[data-page='creations'] .page-head h1, body[data-page='interact'] .page-head h1 { color: var(--chalk); }
+body[data-page='memories'] .page-head h1 { color: var(--chalk); -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill; }
+.intro-head h1 { white-space: nowrap; font-size: clamp(3.6rem, 13.5vw, 14rem); }
+@media (max-width: 860px) {
+  .page-head h1 { overflow-wrap: anywhere; }
+  body .page-head h1 { font-size: clamp(3.4rem, 19vw, 7rem); }
+  .intro-head h1 { font-size: 17vw; }
+}
+
+.bit-tape { letter-spacing: .05em; }
+.map h2 { background: var(--chalk); border: 3px solid var(--ink); padding: 0 .3em; rotate: -3deg; }

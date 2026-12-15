@@ -1,0 +1,44 @@
+{
+  "title": "Music",
+  "heading": "Music",
+  "kicker": "Press play. It follows you around.",
+  "taste": {
+    "heading": "Taste",
+    "body": "Talk about your music taste."
+  },
+  "artists": {
+    "heading": "Favourite artists",
+    "items": [
+      "Talk about artist one.",
+      "Talk about artist two.",
+      "Talk about artist three.",
+      "Talk about artist four."
+    ]
+  },
+  "songs": {
+    "heading": "Songs on repeat",
+    "items": [
+      "Talk about a favourite song.",
+      "Talk about another favourite song.",
+      "Talk about a song with a story."
+    ]
+  },
+  "albums": {
+    "heading": "Albums, front to back",
+    "items": [
+      "Talk about a favourite album.",
+      "Talk about another album."
+    ]
+  },
+  "influences": {
+    "heading": "Influences",
+    "body": "Talk about your musical influences."
+  },
+  "projects": {
+    "heading": "Things I made myself",
+    "body": "Talk about your personal music projects."
+  },
+  "lyricsHeading": "Lyric screen",
+  "play": "Play the library",
+  "discAlt": "A compact disc"
+}

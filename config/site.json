@@ -1,0 +1,85 @@
+{
+  "name": "RDweeb",
+  "titleSeparator": " // ",
+  "description": "RDweeb's corner of the internet.",
+  "goatcounter": {
+    "code": "",
+    "countPrefix": ""
+  },
+  "links": [
+    {
+      "label": "Public link slot 1",
+      "url": ""
+    },
+    {
+      "label": "Public link slot 2",
+      "url": ""
+    }
+  ],
+  "allowRemoteLyricFonts": true,
+  "preload": {
+    "skipFolders": [
+      "assets/memories/full/"
+    ]
+  },
+  "intro": {
+    "video": "assets/video/intro.mp4"
+  },
+  "gate": {
+    "title": "RDweeb",
+    "enter": "Click to enter",
+    "warning": "Everything downloads before the door opens. Sound plays.",
+    "progress": "{done} of {total} files",
+    "bytes": "{loaded} of {size}",
+    "failed": "{count} files would not download. Carrying on.",
+    "preparing": "Counting the boxes",
+    "skip": "Skip download",
+    "playIntro": "Press to play the intro",
+    "skipIntro": "Skip intro",
+    "done": "Door's open"
+  },
+  "chrome": {
+    "skipLink": "Skip to page",
+    "openMap": "Open the map",
+    "closeMap": "Close the map",
+    "mapTitle": "Where to",
+    "mapHint": "Number keys jump straight there. M opens this.",
+    "system": "System",
+    "openSystem": "Open system settings",
+    "close": "Close",
+    "loading": "Loading page",
+    "nextPages": "Elsewhere",
+    "noscript": "This place runs on JavaScript."
+  },
+  "system": {
+    "title": "System",
+    "mute": "Mute everything",
+    "sfx": "Sound effects",
+    "sfxVolume": "Effects volume",
+    "lite": "Lite mode (no motion, no heavy textures)",
+    "clear": "Erase everything this site saved here",
+    "clearConfirm": "Erase saved settings, uploads, scores and downloaded files from this browser?",
+    "cleared": "Erased. Reloading.",
+    "clearNote": "Nothing you do here is sent to a server, apart from an anonymous visit count."
+  },
+  "perf": {
+    "warning": "This device is struggling, so the heavy effects are off.",
+    "undo": "Turn them back on",
+    "dismiss": "Fine"
+  },
+  "counter": {
+    "label": "This many people have been on this site",
+    "note": "Visits, counted anonymously by GoatCounter.",
+    "unset": "Counter not plugged in yet",
+    "unavailable": "The counter is not answering"
+  },
+  "errors": {
+    "json": "{file} is broken: {reason}",
+    "missing": "{file} could not be loaded",
+    "key": "Missing text: {key}",
+    "page": "This page fell over. The details are in the browser console.",
+    "notFoundTitle": "404",
+    "notFound": "Nothing lives here.",
+    "home": "Back to the start"
+  }
+}

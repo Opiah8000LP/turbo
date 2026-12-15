@@ -1,0 +1,68 @@
+{
+  "title": "About",
+  "heading": "About",
+  "kicker": "成分表",
+  "eyeAlt": "An eye made of pooled ink",
+  "personality": {
+    "heading": "Personality",
+    "body": "Talk about your personality."
+  },
+  "values": {
+    "heading": "Composition",
+    "unit": "Per one RDweeb",
+    "rows": [
+      {
+        "name": "Value one",
+        "amount": 38
+      },
+      {
+        "name": "Value two",
+        "amount": 27
+      },
+      {
+        "name": "Value three",
+        "amount": 21
+      },
+      {
+        "name": "Value four",
+        "amount": 14
+      }
+    ],
+    "footnote": "Talk about your personal values and why these amounts."
+  },
+  "curiosities": {
+    "heading": "Currently curious about",
+    "items": [
+      "Talk about a curiosity.",
+      "Talk about another curiosity.",
+      "Talk about a third one."
+    ]
+  },
+  "philosophy": {
+    "heading": "Rules I half follow",
+    "items": [
+      "Talk about a personal philosophy.",
+      "Talk about a second philosophy."
+    ]
+  },
+  "likes": {
+    "heading": "Yes",
+    "items": [
+      "Talk about something you enjoy.",
+      "Talk about another thing you enjoy.",
+      "Talk about a small pleasure."
+    ]
+  },
+  "dislikes": {
+    "heading": "No",
+    "items": [
+      "Talk about something you dislike.",
+      "Talk about a petty grievance.",
+      "Talk about a serious one."
+    ]
+  },
+  "creativity": {
+    "heading": "How things get made",
+    "body": "Talk about how you approach creativity."
+  }
+}

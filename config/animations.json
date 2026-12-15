@@ -1,0 +1,36 @@
+{
+  "mockbot": {
+    "idle": {
+      "frames": 4,
+      "fps": 2
+    },
+    "blink": {
+      "frames": 2,
+      "fps": 10
+    },
+    "talk": {
+      "frames": 4,
+      "fps": 9
+    },
+    "sing": {
+      "frames": 4,
+      "fps": 8
+    },
+    "annoyed": {
+      "frames": 3,
+      "fps": 3
+    }
+  },
+  "introduction": {
+    "frames": 12,
+    "fps": 9
+  },
+  "static": {
+    "frames": 4,
+    "fps": 12
+  },
+  "burst": {
+    "frames": 5,
+    "fps": 30
+  }
+}

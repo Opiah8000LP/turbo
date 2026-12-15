@@ -1,0 +1,117 @@
+{
+  "folder": "assets/sound-effects/",
+  "sounds": {
+    "enter": [
+      "enter.mp3",
+      0.8
+    ],
+    "nav-hover": [
+      "nav-hover.mp3",
+      0.3
+    ],
+    "nav-go": [
+      "nav-go.mp3",
+      0.6
+    ],
+    "map-open": [
+      "map-open.mp3",
+      0.6
+    ],
+    "map-close": [
+      "map-close.mp3",
+      0.5
+    ],
+    "button": [
+      "button.mp3",
+      0.5
+    ],
+    "toggle": [
+      "toggle.mp3",
+      0.5
+    ],
+    "page-transition": [
+      "page-transition.mp3",
+      0.6
+    ],
+    "sticker-drag": [
+      "sticker-drag.mp3",
+      0.4
+    ],
+    "sticker-drop": [
+      "sticker-drop.mp3",
+      0.6
+    ],
+    "bot-pop": [
+      "bot-pop.mp3",
+      0.6
+    ],
+    "bot-talk": [
+      "bot-talk.mp3",
+      0.35
+    ],
+    "bot-poke": [
+      "bot-poke.mp3",
+      0.6
+    ],
+    "censor": [
+      "censor.mp3",
+      0.6
+    ],
+    "ticket-send": [
+      "ticket-send.mp3",
+      0.5
+    ],
+    "upload-ok": [
+      "upload-ok.mp3",
+      0.6
+    ],
+    "error": [
+      "error.mp3",
+      0.6
+    ],
+    "clear-data": [
+      "clear-data.mp3",
+      0.7
+    ],
+    "warning": [
+      "warning.mp3",
+      0.6
+    ],
+    "game-count": [
+      "game-count.mp3",
+      0.7
+    ],
+    "game-hit-perfect": [
+      "game-hit-perfect.mp3",
+      0.5
+    ],
+    "game-hit-good": [
+      "game-hit-good.mp3",
+      0.45
+    ],
+    "game-hit-ok": [
+      "game-hit-ok.mp3",
+      0.4
+    ],
+    "game-miss": [
+      "game-miss.mp3",
+      0.5
+    ],
+    "game-combo": [
+      "game-combo.mp3",
+      0.6
+    ],
+    "game-combo-break": [
+      "game-combo-break.mp3",
+      0.6
+    ],
+    "game-pause": [
+      "game-pause.mp3",
+      0.5
+    ],
+    "game-results": [
+      "game-results.mp3",
+      0.8
+    ]
+  }
+}

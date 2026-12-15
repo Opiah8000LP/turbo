@@ -1,0 +1,42 @@
+{
+  "title": "Thoughts",
+  "heading": "The Log",
+  "kicker": "A podcast you read. Sometimes you can hear it.",
+  "opinions": {
+    "heading": "Opinions",
+    "items": [
+      "Talk about an opinion you will defend.",
+      "Talk about an unpopular one."
+    ]
+  },
+  "observations": {
+    "heading": "Random observations",
+    "items": [
+      "Talk about something you noticed."
+    ]
+  },
+  "ideas": {
+    "heading": "Ideas worth poking",
+    "items": [
+      "Talk about an idea worth exploring."
+    ]
+  },
+  "questions": {
+    "heading": "Open questions",
+    "items": [
+      "Talk about a question you find interesting.",
+      "Talk about another one."
+    ]
+  },
+  "understand": {
+    "heading": "Want to understand",
+    "items": [
+      "Talk about something you want to understand."
+    ]
+  },
+  "journalHeading": "Entries",
+  "listen": "Listen to this entry",
+  "empty": "Nothing logged yet.",
+  "older": "Older entries",
+  "entry": "Entry {number}"
+}

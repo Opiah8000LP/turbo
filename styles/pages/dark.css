@@ -1,0 +1,109 @@
+/* ================= Music: the lens and the jewel case ================= */
+body[data-page='music'] { background: #16141e; color: var(--chalk); }
+.page-music { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3rem 1.2rem; align-items: start; isolation: isolate; }
+.lens { position: absolute; z-index: -1; left: 0; top: 0; width: 100%; height: 56rem; object-fit: cover; -webkit-mask: linear-gradient(#000 70%, transparent); mask: linear-gradient(#000 70%, transparent); }
+.page-music .page-head { grid-column: 1 / 7; text-shadow: 2px 2px 0 #000; }
+.page-music h1 { font-style: italic; }
+.jewel { grid-column: 7 / 12; grid-row: 1; position: relative; margin-top: 2rem; aspect-ratio: 5 / 4; }
+.sleeve { position: absolute; left: 0; top: 8%; width: 62%; aspect-ratio: 1; object-fit: cover; border: 6px solid rgb(238 238 232 / .85); rotate: -4deg; z-index: 1; }
+.disc { position: absolute; right: 0; top: 0; width: 76%; }
+.big-play { position: absolute; z-index: 2; left: 8%; bottom: 0; font-size: 1.3rem; color: var(--ink); }
+.booth { grid-column: 2 / 12; }
+.booth .lyric-screen { border-color: var(--chalk); }
+.taste { grid-column: 1 / 5; font-size: 1.25rem; }
+.artists { grid-column: 6 / 13; }
+.artists ul { list-style: none; padding: 0; font: 400 clamp(1.6rem, 4vw, 3.2rem)/1.25 var(--display); }
+.artists li:nth-child(even) { padding-left: 3rem; font-style: italic; color: var(--lilac); }
+.inlay { grid-column: 2 / 10; display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; background: var(--chalk); color: var(--ink); padding: 1.5rem 2rem; border-left: 2.5rem solid var(--ultra); font-family: var(--machine); }
+.influences { grid-column: 7 / 13; }
+.projects { grid-column: 1 / 7; border: 1px dashed var(--chalk); padding: 1.2rem; }
+
+/* ================= Creative Work: the light table ================= */
+body[data-page='creations'] { background: #101012; color: var(--chalk); }
+.strip h2 { font-family: var(--machine); }
+.frames { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.2rem; align-items: start; background: #f8f8f2; color: var(--ink); padding: 2rem 1.2rem; }
+.frame { position: relative; margin: 0; grid-column: span 3; }
+.frame:nth-child(1) { grid-column: span 6; grid-row: span 2; }
+.frame:nth-child(4) { grid-column: span 4; rotate: -1.5deg; }
+.frame:nth-child(5) { grid-column: span 5; }
+.frame img, .frame-empty { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 8px solid var(--ink); }
+.frame-empty { display: grid; place-items: center; background: url('../../assets/backgrounds/clouds-b.webp') center / cover; }
+.frame-empty span { background: var(--ink); color: var(--chalk); padding: .1rem .6rem; font-family: var(--machine); }
+.frame figcaption { display: grid; margin-top: .4rem; }
+.frame figcaption b { font: 400 1.4rem var(--display); }
+.frame i { position: absolute; top: -.8rem; left: -.4rem; background: var(--flare); color: var(--ink); font: 1rem var(--machine); padding: 0 .4rem; }
+.notes { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2rem 1.2rem; margin: 4rem 0; }
+.note-art { grid-column: 1 / 6; font-size: 1.25rem; }
+.note-editing { grid-column: 7 / 11; margin-top: 3rem; border-top: 6px solid var(--acid); padding-top: 1rem; }
+.note-web { grid-column: 3 / 8; font-family: var(--written); }
+.note-experiments { grid-column: 8 / 13; background: var(--teal); color: var(--ink); padding: 1.2rem; rotate: 1.5deg; }
+.unfinished { display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; }
+.unfinished h2 { width: 100%; font-family: 'Redaction Torn', var(--display); font-size: clamp(3rem, 9vw, 7rem); }
+.unfinished article { position: relative; flex: 1 1 17rem; max-width: 28rem; border: 2px dashed var(--chalk); padding: 1.2rem 1.2rem 3rem; }
+.unfinished article:nth-of-type(2) { margin-top: 3rem; }
+.stamp { position: absolute; right: .8rem; bottom: .6rem; rotate: -12deg; border: 4px double var(--flare); color: var(--flare); padding: 0 .6rem; font: 400 1.5rem var(--machine); }
+
+/* ================= Archive: memory cards and the graveyard ================= */
+body[data-page='memories'] { background: var(--lilac); }
+.page-memories > * { min-width: 0; }
+.page-memories { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2rem 4rem; align-items: start; }
+.page-memories .page-head { grid-column: 1 / -1; }
+.memory-card { background: var(--ink); color: var(--chalk); padding: 1.5rem; clip-path: polygon(0 0, 92% 0, 100% 5%, 100% 100%, 0 100%); }
+.blocks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; list-style: none; padding: 0; }
+.blocks li { aspect-ratio: 1; min-width: 0; min-height: 0; }
+.blocks button { width: 100%; height: 100%; padding: 0; border: 2px solid var(--chalk); background: none; }
+.blocks button:hover { border-color: var(--acid); }
+.blocks img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vacant { display: grid; place-items: center; border: 2px dashed #55555f; font: .85rem var(--machine); text-align: center; color: #b9b9c4; }
+.card-turn { display: flex; align-items: center; gap: 1rem; font-family: var(--machine); }
+.card-turn p { margin: 0; }
+.graveyard ul { list-style: none; padding: 0; }
+.graveyard li { background: var(--chalk); border: 2px solid var(--ink); border-radius: 9rem 9rem 0 0; padding: 3.5rem 1.5rem 1rem; margin-bottom: 1.5rem; text-align: center; }
+.graveyard li:nth-child(2) { rotate: 2deg; margin-left: 2rem; }
+.graveyard li:nth-child(3) { rotate: -2.5deg; margin-right: 2rem; }
+.graveyard dl { display: flex; justify-content: center; gap: .4rem; font-family: var(--machine); }
+.graveyard dd { margin: 0 1rem 0 0; }
+
+/* ================= Interactive Zone: the machine room ================= */
+body[data-page='interact'] { background: var(--ink); color: var(--chalk); }
+.page-interact { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3rem 1.2rem; align-items: start; }
+.page-interact .page-head { grid-column: 1 / -1; }
+.page-interact h1 { color: var(--acid); font-family: 'Redaction Torn', var(--display); }
+.cartridge { grid-column: 1 / 8; position: relative; overflow: hidden; padding: 2.5rem 2rem; background: var(--ultra); clip-path: polygon(0 0, 78% 0, 82% 6%, 100% 6%, 100% 100%, 0 100%); }
+.cartridge h2 { font-size: clamp(3rem, 8vw, 6.5rem); position: relative; }
+.cartridge p { max-width: 24rem; position: relative; }
+.cartridge-art { position: absolute; right: -6rem; bottom: -7rem; width: 24rem; filter: invert(1); opacity: .6; }
+.launch { position: relative; font-size: 1.5rem; }
+.desk { grid-column: 8 / 13; grid-row: 2 / 4; background: var(--chalk); color: var(--ink); padding: 1.2rem; }
+.ticket-log { list-style: none; padding: 0; max-height: 22rem; overflow: auto; font-family: var(--written); }
+.ticket-log li { border-top: 1px dashed var(--ink); padding: .5rem 0; }
+.ticket-log p { margin: 0; }
+.ticket-no { font-family: var(--machine); color: var(--ultra); }
+.reply.plain { font-family: var(--read); }
+.desk form { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.desk label { width: 100%; font-family: var(--machine); }
+.desk input, .booth-censor input { flex: 1; min-width: 10rem; padding: .45rem; border: 2px solid var(--ink); background: #fff; color: var(--ink); }
+.quick { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; }
+.desk .quick button { font-size: .9rem; padding: .2rem .5rem; }
+.stickers { grid-column: 1 / 8; }
+.table { position: relative; height: 26rem; margin-bottom: 1rem; overflow: hidden; background: var(--chalk) url('../../assets/backgrounds/grid-curved.svg') center / cover; }
+.sticker { position: absolute; width: 16%; min-width: 4.5rem; padding: 0; border: 0; background: none; touch-action: none; cursor: grab; }
+.sticker img { width: 100%; max-height: 8rem; object-fit: contain; pointer-events: none; filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff); }
+html[data-lite] .sticker img { filter: none; }
+.booth-censor { grid-column: 2 / 8; background: var(--acid); color: var(--ink); padding: 1.2rem; rotate: -1deg; }
+.booth-censor label { display: block; font-family: var(--machine); }
+.booth-censor input { width: 100%; }
+.booth-censor output { display: block; min-height: 2.5rem; margin-top: .8rem; font: 700 1.5rem/1.6 var(--written); overflow-wrap: anywhere; }
+.jack { grid-column: 9 / 13; border: 1px dashed var(--chalk); padding: 1.2rem; rotate: 2deg; }
+
+@media (max-width: 860px) {
+  .page-music, .page-memories, .page-interact { display: flex; flex-direction: column; align-items: stretch; gap: 2.5rem; }
+  .jewel { width: 92%; align-self: center; margin: 0; }
+  .artists li:nth-child(even) { padding-left: 1.5rem; }
+  .inlay { grid-template-columns: 1fr; border-left-width: 1rem; padding: 1rem; }
+  .frames, .notes { display: flex; flex-direction: column; }
+  .note-editing { margin-top: 0; }
+  .frame:nth-child(even) { width: 88%; align-self: flex-end; }
+  .unfinished article { max-width: none; }
+  .blocks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

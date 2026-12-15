@@ -1,0 +1,235 @@
+SOUND EFFECTS
+=============
+
+The site ships with no sounds. Put your own MP3s in assets/sound-effects/ using
+these exact names, then run: python3 tools/build.py
+A missing file is simply silent. None of them loop.
+
+Volume: the number below is each sound's own level, set in config/sfx.json.
+It is multiplied by the visitor's effects volume (System panel), which also
+has an on/off switch and a mute for everything.
+Keep files short and trimmed, with no silence at the start.
+
+enter.mp3
+  Where:    Click to enter button
+  Trigger:  Visitor clicks it
+  Duration: 0.5-1.5 s
+  Sounds:   A door, tape start or CRT switching on
+  Loop:     no
+  Volume:   0.8
+
+nav-hover.mp3
+  Where:    Map
+  Trigger:  Pointer moves over a page tag
+  Duration: under 0.15 s
+  Sounds:   Tiny tick
+  Loop:     no
+  Volume:   0.3
+
+nav-go.mp3
+  Where:    Any page change
+  Trigger:  A link or number key is used
+  Duration: under 0.3 s
+  Sounds:   Sharp click or stab
+  Loop:     no
+  Volume:   0.6
+
+page-transition.mp3
+  Where:    Cut between pages
+  Trigger:  The next page slams in
+  Duration: about 0.5 s
+  Sounds:   Tape slice or static burst
+  Loop:     no
+  Volume:   0.6
+
+map-open.mp3
+  Where:    Map
+  Trigger:  Map opens
+  Duration: under 0.5 s
+  Sounds:   Upward zip
+  Loop:     no
+  Volume:   0.6
+
+map-close.mp3
+  Where:    Map
+  Trigger:  Map closes
+  Duration: under 0.4 s
+  Sounds:   Downward zip
+  Loop:     no
+  Volume:   0.5
+
+button.mp3
+  Where:    System panel and game menu
+  Trigger:  A button is pressed
+  Duration: under 0.2 s
+  Sounds:   Plastic click
+  Loop:     no
+  Volume:   0.5
+
+toggle.mp3
+  Where:    System panel
+  Trigger:  A switch is flipped
+  Duration: under 0.2 s
+  Sounds:   Switch clack
+  Loop:     no
+  Volume:   0.5
+
+sticker-drag.mp3
+  Where:    Interactive Zone
+  Trigger:  A sticker is picked up
+  Duration: under 0.3 s
+  Sounds:   Peel
+  Loop:     no
+  Volume:   0.4
+
+sticker-drop.mp3
+  Where:    Interactive Zone
+  Trigger:  A sticker is put down
+  Duration: under 0.3 s
+  Sounds:   Slap
+  Loop:     no
+  Volume:   0.6
+
+bot-pop.mp3
+  Where:    MOCK BOT
+  Trigger:  A speech bubble appears
+  Duration: under 0.3 s
+  Sounds:   Pop or blip
+  Loop:     no
+  Volume:   0.6
+
+bot-talk.mp3
+  Where:    MOCK BOT
+  Trigger:  It says another line or answers a ticket
+  Duration: under 0.5 s
+  Sounds:   Short grumpy chirp
+  Loop:     no
+  Volume:   0.35
+
+bot-poke.mp3
+  Where:    MOCK BOT
+  Trigger:  It is clicked
+  Duration: under 0.4 s
+  Sounds:   Offended squeak
+  Loop:     no
+  Volume:   0.6
+
+censor.mp3
+  Where:    MOCK BOT and censor booth
+  Trigger:  A blocked word appears
+  Duration: under 0.6 s
+  Sounds:   Bleep
+  Loop:     no
+  Volume:   0.6
+
+ticket-send.mp3
+  Where:    Support desk
+  Trigger:  A ticket is sent
+  Duration: under 0.5 s
+  Sounds:   Dot matrix print or stamp
+  Loop:     no
+  Volume:   0.5
+
+upload-ok.mp3
+  Where:    Player
+  Trigger:  An MP3 is added
+  Duration: under 0.6 s
+  Sounds:   Disc tray or confirm
+  Loop:     no
+  Volume:   0.6
+
+error.mp3
+  Where:    Player
+  Trigger:  A file is rejected
+  Duration: under 0.6 s
+  Sounds:   Buzz
+  Loop:     no
+  Volume:   0.6
+
+clear-data.mp3
+  Where:    System panel
+  Trigger:  Saved data is erased
+  Duration: under 1 s
+  Sounds:   Shredder or tape wipe
+  Loop:     no
+  Volume:   0.7
+
+warning.mp3
+  Where:    Lag warning
+  Trigger:  Lite mode switches on by itself
+  Duration: under 0.8 s
+  Sounds:   Two-tone alert
+  Loop:     no
+  Volume:   0.6
+
+game-count.mp3
+  Where:    Rhyme game
+  Trigger:  Each count-in number
+  Duration: under 0.3 s
+  Sounds:   Stick click
+  Loop:     no
+  Volume:   0.7
+
+game-hit-perfect.mp3
+  Where:    Rhyme game
+  Trigger:  Perfect hit
+  Duration: under 0.12 s
+  Sounds:   Bright snap
+  Loop:     no
+  Volume:   0.5
+
+game-hit-good.mp3
+  Where:    Rhyme game
+  Trigger:  Good hit
+  Duration: under 0.12 s
+  Sounds:   Snap
+  Loop:     no
+  Volume:   0.45
+
+game-hit-ok.mp3
+  Where:    Rhyme game
+  Trigger:  Late or early hit
+  Duration: under 0.12 s
+  Sounds:   Dull tap
+  Loop:     no
+  Volume:   0.4
+
+game-miss.mp3
+  Where:    Rhyme game
+  Trigger:  A note is missed
+  Duration: under 0.3 s
+  Sounds:   Low thud
+  Loop:     no
+  Volume:   0.5
+
+game-combo.mp3
+  Where:    Rhyme game
+  Trigger:  Every 50th hit in a row
+  Duration: under 1 s
+  Sounds:   Riser or crowd stab
+  Loop:     no
+  Volume:   0.6
+
+game-combo-break.mp3
+  Where:    Rhyme game
+  Trigger:  A combo is lost
+  Duration: under 0.6 s
+  Sounds:   Tape stop
+  Loop:     no
+  Volume:   0.6
+
+game-pause.mp3
+  Where:    Rhyme game
+  Trigger:  Game paused
+  Duration: under 0.5 s
+  Sounds:   Record stop
+  Loop:     no
+  Volume:   0.5
+
+game-results.mp3
+  Where:    Rhyme game
+  Trigger:  Results screen
+  Duration: 1-3 s
+  Sounds:   Fanfare, the worse the better
+  Loop:     no
+  Volume:   0.8

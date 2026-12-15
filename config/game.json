@@ -1,0 +1,174 @@
+{
+  "difficulties": [
+    {
+      "id": "easy",
+      "label": "Easy",
+      "lanes": 2,
+      "keys": [
+        "KeyF",
+        "KeyJ"
+      ],
+      "labels": [
+        "F",
+        "J"
+      ],
+      "minGap": 0.42,
+      "keep": 0.4,
+      "chords": 0,
+      "approach": 2.1
+    },
+    {
+      "id": "normal",
+      "label": "Normal",
+      "lanes": 3,
+      "keys": [
+        "KeyF",
+        "Space",
+        "KeyJ"
+      ],
+      "labels": [
+        "F",
+        "Space",
+        "J"
+      ],
+      "minGap": 0.28,
+      "keep": 0.6,
+      "chords": 0,
+      "approach": 1.8
+    },
+    {
+      "id": "hard",
+      "label": "Hard",
+      "lanes": 4,
+      "keys": [
+        "KeyD",
+        "KeyF",
+        "KeyJ",
+        "KeyK"
+      ],
+      "labels": [
+        "D",
+        "F",
+        "J",
+        "K"
+      ],
+      "minGap": 0.17,
+      "keep": 0.82,
+      "chords": 0.06,
+      "approach": 1.45
+    },
+    {
+      "id": "extreme",
+      "label": "Extreme",
+      "lanes": 10,
+      "keys": [
+        "KeyA",
+        "KeyS",
+        "KeyD",
+        "KeyF",
+        "KeyG",
+        "KeyH",
+        "KeyJ",
+        "KeyK",
+        "KeyL",
+        "Semicolon"
+      ],
+      "labels": [
+        "A",
+        "S",
+        "D",
+        "F",
+        "G",
+        "H",
+        "J",
+        "K",
+        "L",
+        ";"
+      ],
+      "minGap": 0.085,
+      "keep": 1,
+      "chords": 0.22,
+      "approach": 1.25
+    }
+  ],
+  "windows": {
+    "perfect": 0.045,
+    "good": 0.09,
+    "ok": 0.14
+  },
+  "points": {
+    "perfect": 300,
+    "good": 200,
+    "ok": 100
+  },
+  "comboStep": 10,
+  "maxMultiplier": 4,
+  "laneColours": [
+    "#7DFA2C",
+    "#F5260F",
+    "#8C87F2",
+    "#EEEEE8",
+    "#0B8C8A"
+  ],
+  "grades": [
+    [
+      0.95,
+      "S"
+    ],
+    [
+      0.88,
+      "A"
+    ],
+    [
+      0.75,
+      "B"
+    ],
+    [
+      0.6,
+      "C"
+    ],
+    [
+      0,
+      "D"
+    ]
+  ],
+  "text": {
+    "title": "Rhyme Game",
+    "intro": "Notes are read straight out of the song. Press the lane key as each shard crosses the line.",
+    "estimate": "Patterns are estimated from the audio, so some songs chart better than others.",
+    "song": "Song",
+    "difficulty": "Difficulty",
+    "lanes": "{count} lanes",
+    "start": "Start",
+    "upload": "Bring your own MP3",
+    "noSongs": "There are no songs yet. Bring an MP3.",
+    "analysing": "Listening to the song",
+    "failed": "That file could not be analysed.",
+    "tooQuiet": "Not enough beats found in that one. Try another song.",
+    "pause": "Pause",
+    "resume": "Resume",
+    "restart": "Restart",
+    "quit": "Quit",
+    "paused": "Paused",
+    "score": "Score",
+    "combo": "Combo",
+    "multiplier": "Multiplier",
+    "accuracy": "Accuracy",
+    "perfect": "Perfect",
+    "good": "Good",
+    "ok": "OK",
+    "miss": "Miss",
+    "offset": "Timing offset (ms)",
+    "offsetHelp": "Move right if your hits register early. Bluetooth audio usually needs it.",
+    "results": "Results",
+    "grade": "Grade",
+    "maxCombo": "Best combo",
+    "notes": "{count} notes at about {bpm} BPM",
+    "best": "Best on this device: {score}",
+    "newBest": "New best",
+    "again": "Play again",
+    "menu": "Pick another",
+    "lane": "Lane {number}",
+    "canvas": "Note highway"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "name": "MOCK BOT",
+  "text": {
+    "poke": "Poke MOCK BOT",
+    "hush": "Tell MOCK BOT to shut up",
+    "unhush": "Let MOCK BOT talk",
+    "singing": "MOCK BOT is singing",
+    "censored": "censored word",
+    "alt": "MOCK BOT, a grumpy blue speaker with one eye"
+  },
+  "timing": {
+    "minGapSeconds": 6,
+    "holdSeconds": 5.5,
+    "idleSeconds": 45,
+    "singChance": 0.14,
+    "singWordsMin": 2,
+    "singWordsMax": 6,
+    "lyricCommentChance": 0.06,
+    "comboMilestones": [10, 25, 50, 100, 200, 400]
+  },
+  "censor": {
+    "words": ["damn", "hell", "crap", "ass", "idiot", "stupid", "shit", "fuck", "bitch", "bastard", "piss", "moron"],
+    "suffixes": ["", "s", "ed", "ing", "y", "er"],
+    "symbols": ["#", "@", "!", "%", "&", "*", "$", "?"],
+    "colours": {
+      "#": "#FF4D4D", "@": "#FFD23F", "!": "#7DFA2C", "%": "#3FD8FF",
+      "&": "#FF6BD6", "*": "#FF9A1F", "$": "#8C87F2", "?": "#FFFFFF"
+    },
+    "minBlock": 3,
+    "maxBlock": 6
+  },
+  "events": {
+    "page:introduction": [
+      "Oh. A visitor. Wipe your feet.",
+      "The front page. Riveting. You found the door you walked in through.",
+      "Welcome or whatever.",
+      "If you came here to learn who RDweeb is, lower your expectations. Then dig."
+    ],
+    "page:about": [
+      "An ingredients label for a person. Sure. That's normal.",
+      "Read all of it. There's a test. There isn't, but read it.",
+      "You want to know about them that badly? Weird. Scroll."
+    ],
+    "page:interests": [
+      "A wall of flyers for gigs that never happened.",
+      "Six hobbies. Zero finished. I'm guessing.",
+      "Don't touch the tape, it's barely holding."
+    ],
+    "page:music": [
+      "Finally, the only room in this dump with taste. Questionable taste.",
+      "Put something on. Silence makes me think.",
+      "If you skip a song in the first five seconds I'm telling."
+    ],
+    "page:creations": [
+      "The light table. Look with your eyes, not your greasy cursor.",
+      "Half of this says unfinished. That's the honest half.",
+      "Go on, say it's nice. Say it like you mean it."
+    ],
+    "page:thoughts": [
+      "Unfiltered thoughts. God help you.",
+      "This is the part where they talk and you can't interrupt.",
+      "Long page. You're reading it? Sure you are."
+    ],
+    "page:memories": [
+      "Every screenshot ever. Hoarding, but make it digital.",
+      "The graveyard's on the left. Be respectful or don't.",
+      "Some of these projects died screaming."
+    ],
+    "page:currently": [
+      "Currently: probably procrastinating.",
+      "Progress bars. Adorable. Come back in a year.",
+      "What are YOU currently doing? Exactly."
+    ],
+    "page:interact": [
+      "Oh no. You found the buttons.",
+      "File a ticket. I dare you. I won't read it.",
+      "Play the game. I need something to judge."
+    ],
+    "page:notfound": ["You got lost on a website with nine pages. Incredible."],
+    "return": [
+      "Back here again? Did you forget something or just have nowhere to be?",
+      "We did this room already.",
+      "Again. Cool. Love the commitment."
+    ],
+    "poke": [
+      "Don't.",
+      "Poke me again and see what happens. Nothing. Nothing happens. Still don't.",
+      "What.",
+      "I have a safety pin and I'm not afraid to point at it.",
+      "Do you poke everything you don't understand?",
+      "That's my good side, idiot.",
+      "Okay, that one kind of tickled. Forget I said that."
+    ],
+    "pokeALot": [
+      "Seven pokes. You need a hobby. There's a whole page of them over there.",
+      "I'm filing a complaint about you, with me, and I'm ignoring it."
+    ],
+    "idle": [
+      "Did you die?",
+      "Hello? The page doesn't scroll itself.",
+      "I could nap. I'm going to act like I'm napping.",
+      "You're still here. Huh. That's almost nice.",
+      "Damn, it's quiet."
+    ],
+    "music:start": [
+      "Now playing {song}. Bold.",
+      "{song}. Okay. I've heard worse today.",
+      "Oh, this one. Fine. FINE.",
+      "Turn it up or turn it off, no cowardly middle volume."
+    ],
+    "music:startUpload": [
+      "You brought your own. I don't know it, so I'm not singing it.",
+      "Outside music in my house? {song}? We'll see."
+    ],
+    "music:noLyrics": ["Nobody gave me the words to {song}, so I'll just stand here."],
+    "music:pause": ["I was listening to that.", "Pausing it mid-song. Sociopath.", "Silence. Great. Now I can hear you breathing."],
+    "music:ended": ["And it's over. Like all good things. And that one."],
+    "music:seek": ["Skipping around? Commit.", "You missed a bit. On purpose. Rude."],
+    "lyric": [
+      "\"{line}\". Deep. Allegedly.",
+      "Did they just say \"{line}\"? Okay.",
+      "This line. This one's mine, shut up."
+    ],
+    "lyric:gap": ["Instrumental. I'm not doing air guitar, I don't have the arms."],
+    "game:start": [
+      "I'm singing. You're pressing. Don't ruin it.",
+      "Try to keep up, or don't. I get paid the same. Nothing.",
+      "If you miss the first note I'm never letting it go."
+    ],
+    "game:combo": [
+      "{combo} in a row. Who taught you?",
+      "{combo}. Don't get cocky.",
+      "Okay, {combo} is annoyingly good.",
+      "Damn. {combo}."
+    ],
+    "game:miss": ["Oops.", "That was the note. That was it, right there.", "My aerial has better timing.", "Are your fingers asleep?", "Wow. Crap."],
+    "game:break": ["There goes the combo. I was getting attached.", "And it's gone. You absolute idiot."],
+    "game:pause": ["Scared?", "Take your time. I'll just hold this note forever."],
+    "game:good": ["Fine. That was good. I hate it here.", "Grade {grade}. Don't expect a sticker."],
+    "game:bad": ["Grade {grade}. We don't have to talk about it.", "That was a stupid amount of missing.", "Grade {grade}. Have you considered the sticker table?"],
+    "upload": ["Your file never leaves this browser. I'm not interested in it anyway."],
+    "sticker": ["Put it there. No, there. No. You're bad at this.", "Interior design by someone with no eyes."],
+    "lite": ["Your machine was wheezing so I turned the fancy crap off."]
+  },
+  "tickets": {
+    "rules": [
+      { "match": ["broken", "bug", "error", "not working", "crash"], "replies": ["Have you tried not being the one using it?", "It's not broken, it's distressed. That's the art direction.", "Noted. Filed under stuff I refuse to care about."] },
+      { "match": ["bored", "boring", "nothing to do"], "replies": ["There is a rhythm game three inches from your face.", "Boredom is free. Enjoy your free thing.", "Go drag a sticker around like the rest of us."] },
+      { "match": ["nice", "love", "like you", "cute", "compliment"], "replies": ["Your cursor moves adequately. That's all you get.", "Ugh. Fine. You showed up. That counts for something. Don't make it weird.", "No."] },
+      { "match": ["who", "rdweeb", "owner"], "replies": ["The person who built this and then left me in it.", "A dweeb. It's in the name. Read the pages.", "Speaks Russian. That's your one clue and it's a bad one."] },
+      { "match": ["song", "music", "playing", "lyrics"], "when": "playing", "replies": ["It's {song}. The player says so. In writing.", "{song}. Next question."] },
+      { "match": ["song", "music", "playing", "lyrics"], "replies": ["Nothing's playing. You could fix that. You won't.", "Silence, by me."] },
+      { "match": ["page", "where", "lost", "find"], "replies": ["You're on {page}. The map is the big spiky thing up top.", "Lost on {page}? Incredible work."] },
+      { "match": ["hello", "hi", "hey"], "replies": ["Yeah, hi. What.", "Hey. You're standing in my light."] },
+      { "match": ["help", "please", "how"], "replies": ["This is the support desk. There is no support. There is a desk.", "Help yourself. Literally.", "I'd help but I'm choosing not to."] },
+      { "match": ["sad", "tired", "lonely", "bad day"], "replies": ["...Okay, that one I won't mock. Put a song on and sit a minute. And tell an actual person, not the speaker box."] },
+      { "match": ["kill myself", "suicide", "self harm", "want to die", "hurt myself"], "plain": true, "replies": ["Dropping the act: I'm a scripted toy and can't help with this, but it matters. Please contact someone now: a local emergency number, a crisis line (findahelpline.com lists them by country), or a person you trust."] }
+    ],
+    "fallback": ["I didn't read that and I stand by it.", "Cool story. Ticket closed.", "Wow. No.", "Have you tried typing something interesting?", "Forwarding this to the bin.", "Sure. Whatever that means."]
+  }
+}

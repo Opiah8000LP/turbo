@@ -1,0 +1,69 @@
+{
+  "comment": "Drop files into assets/music and they appear here. Use tracks[] to name them or set the order.",
+  "autoAdd": true,
+  "tracks": [
+    {
+      "id": "1",
+      "title": "",
+      "artist": "",
+      "album": ""
+    }
+  ],
+  "formats": {
+    "mp3": "audio/mpeg",
+    "m4a": "audio/mp4",
+    "aac": "audio/aac",
+    "ogg": "audio/ogg",
+    "opus": "audio/ogg; codecs=opus",
+    "flac": "audio/flac",
+    "wav": "audio/wav",
+    "webm": "audio/webm"
+  },
+  "artFormats": [
+    "webp",
+    "avif",
+    "png",
+    "jpg",
+    "jpeg",
+    "gif",
+    "svg"
+  ],
+  "defaultArt": "assets/albums/_default.webp",
+  "text": {
+    "title": "Player",
+    "play": "Play",
+    "pause": "Pause",
+    "next": "Next song",
+    "previous": "Previous song",
+    "seek": "Position in song",
+    "volume": "Volume",
+    "shuffle": "Shuffle",
+    "repeatOff": "Repeat off",
+    "repeatAll": "Repeat all",
+    "repeatOne": "Repeat one",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "open": "Open playlist",
+    "close": "Close playlist",
+    "playlist": "Playlist",
+    "empty": "No songs yet. Put files in assets/music, or add your own below.",
+    "nothing": "Nothing playing",
+    "unknownArtist": "Unknown artist",
+    "upload": "Add MP3s from your device",
+    "keep": "Keep my uploads on this device",
+    "temporary": "yours, temporary",
+    "kept": "yours, saved here",
+    "uploadNote": "Uploads stay in your browser. Nobody else can see or hear them.",
+    "notMp3": "{name} is not an MP3.",
+    "unsupported": "This browser cannot play .{ext} files. MP3 works everywhere.",
+    "failed": "{name} would not load.",
+    "remove": "Remove {name}",
+    "moveUp": "Move {name} up",
+    "moveDown": "Move {name} down",
+    "art": "Cover art for {name}",
+    "keys": "Space play/pause. J and L skip ten seconds. N and P change song.",
+    "lyrics": "Lyrics",
+    "noLyrics": "No timed lyrics for this one.",
+    "lyricsBroken": "The lyric file for this song is broken."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "pages": [
+    {
+      "id": "introduction",
+      "label": "Introduction",
+      "path": "index.html",
+      "x": 50,
+      "y": 47,
+      "note": "start here"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "path": "pages/about.html",
+      "x": 23,
+      "y": 24,
+      "note": "composition"
+    },
+    {
+      "id": "interests",
+      "label": "Interests",
+      "path": "pages/interests.html",
+      "x": 69,
+      "y": 17,
+      "note": "wall of flyers"
+    },
+    {
+      "id": "music",
+      "label": "Music",
+      "path": "pages/music.html",
+      "x": 82,
+      "y": 43,
+      "note": "jewel case"
+    },
+    {
+      "id": "creations",
+      "label": "Creative Work",
+      "path": "pages/creations.html",
+      "x": 71,
+      "y": 74,
+      "note": "light table"
+    },
+    {
+      "id": "thoughts",
+      "label": "Thoughts",
+      "path": "pages/thoughts.html",
+      "x": 39,
+      "y": 80,
+      "note": "the log"
+    },
+    {
+      "id": "memories",
+      "label": "Archive",
+      "path": "pages/memories.html",
+      "x": 14,
+      "y": 68,
+      "note": "memory cards"
+    },
+    {
+      "id": "currently",
+      "label": "Currently",
+      "path": "pages/currently.html",
+      "x": 11,
+      "y": 46,
+      "note": "right now"
+    },
+    {
+      "id": "interact",
+      "label": "Interactive Zone",
+      "path": "pages/interact.html",
+      "x": 46,
+      "y": 13,
+      "note": "touch things"
+    }
+  ]
+}

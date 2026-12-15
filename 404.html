@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+// GitHub serves this file for any missing address. Point links at the site root.
+(() => {
+  const parts = location.pathname.split('/');
+  const project = location.hostname.endsWith('.github.io') && parts.length > 2 ? `/${parts[1]}/` : '/';
+  const base = document.createElement('base');
+  base.href = project;
+  document.head.prepend(base);
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0A0C">
+<meta name="description" content="RDweeb's corner of the internet.">
+<title>RDweeb</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/chrome.css">
+<link rel="stylesheet" href="styles/widgets.css">
+<link rel="stylesheet" href="styles/game.css">
+<link rel="stylesheet" href="styles/pages/light.css">
+<link rel="stylesheet" href="styles/pages/dark.css">
+<link rel="stylesheet" href="styles/chaos.css">
+<script type="module" src="scripts/main.js"></script>
+</head>
+<body data-page="notfound">
+<main id="main" tabindex="-1"></main>
+<noscript><p>This place runs on JavaScript.</p></noscript>
+</body>
+</html>

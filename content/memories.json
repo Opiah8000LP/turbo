@@ -1,0 +1,43 @@
+{
+  "title": "Archive",
+  "heading": "Archive",
+  "kicker": "Nothing here gets thrown out.",
+  "abandoned": {
+    "heading": "Abandoned projects",
+    "born": "Started",
+    "died": "Dropped",
+    "items": [
+      {
+        "name": "Abandoned project one",
+        "born": "Year",
+        "died": "Year",
+        "body": "Talk about what it was and what happened."
+      },
+      {
+        "name": "Abandoned project two",
+        "born": "Year",
+        "died": "Year",
+        "body": "Talk about what it was and what happened."
+      },
+      {
+        "name": "Abandoned project three",
+        "born": "Year",
+        "died": "Year",
+        "body": "Talk about what it was and what happened."
+      }
+    ]
+  },
+  "cards": {
+    "heading": "Memory cards",
+    "help": "Every screenshot, eight blocks to a card.",
+    "card": "Card {number}",
+    "empty": "Empty block",
+    "none": "No screenshots saved yet.",
+    "previous": "Previous card",
+    "next": "Next card",
+    "open": "Open screenshot {number}",
+    "alt": "Screenshot {number}",
+    "close": "Close screenshot"
+  },
+  "captions": {}
+}

@@ -1,0 +1,60 @@
+.skip { position: fixed; left: 50%; top: -5rem; z-index: 100; background: var(--ink); color: var(--chalk); padding: .5rem 1rem; }
+.skip:focus { top: .5rem; }
+
+.map-button { position: fixed; z-index: 40; top: .6rem; left: .6rem; display: flex; align-items: center; gap: .5rem; padding: 0; border: 0; background: none; font-family: var(--machine); }
+.map-button img { width: 3.4rem; height: 3.4rem; rotate: -6deg; }
+.map-button:hover img { rotate: 8deg; }
+.map-where { background: var(--ink); color: var(--chalk); padding: .1em .5em; }
+.system-button { position: fixed; z-index: 40; top: .9rem; right: .9rem; background: var(--chalk); border: 2px solid var(--ink); color: var(--ink); }
+
+dialog { color: var(--ink); }
+.map { width: 100vw; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--chalk); overflow: auto; }
+.map::backdrop { background: var(--ink); }
+.map-rings { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: min(92vh, 92vw); opacity: .7; }
+.map h2 { position: absolute; left: 2rem; bottom: 1rem; font-size: clamp(2rem, 6vw, 5rem); }
+.map-close { position: absolute; z-index: 2; top: 1rem; right: 1rem; }
+.map-hint { position: absolute; right: 1.5rem; bottom: 1rem; max-width: 16rem; font-family: var(--machine); text-align: right; }
+.map ul { list-style: none; margin: 0; padding: 0; }
+.map li { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); }
+.map a { display: grid; grid-template-columns: auto auto; align-items: baseline; column-gap: .5rem; text-decoration: none; background: var(--chalk); padding: .2rem .5rem; border-bottom: 1px solid var(--ink); }
+.map a b { font: 400 clamp(1.2rem, 2.4vw, 2.1rem)/1.1 var(--display); }
+.map a small { grid-column: 2; font-family: var(--machine); }
+.map kbd { font-family: var(--machine); color: var(--ultra); }
+.map a:hover, .map a:focus-visible { background: var(--acid); }
+.map a[aria-current='page'] { background: var(--ink); color: var(--chalk); }
+.map a[aria-current='page'] kbd { color: var(--acid); }
+@media (max-width: 760px) {
+  .map-rings { top: 30%; }
+  .map nav { padding: 4.5rem 1rem 8rem; }
+  .map li { position: static; margin: 0 0 .7rem calc(var(--x) * .45%); }
+  .map h2, .map-hint { display: none; }
+  .map-where { display: none; }
+}
+
+.system { width: min(26rem, 92vw); border: 3px solid var(--ink); background: var(--chalk); padding: 1.5rem; box-shadow: 12px 12px 0 var(--ultra); }
+.system::backdrop { background: rgb(10 10 12 / .72); }
+.system-close { position: absolute; top: .5rem; right: .5rem; }
+.switch { display: flex; gap: .7rem; align-items: baseline; margin: .7rem 0; }
+.system-volume { display: block; margin-top: 1rem; font-family: var(--machine); }
+.system input[type='range'] { width: 100%; accent-color: var(--ultra); }
+.system-links { list-style: none; padding: 0; }
+.system-note { font-size: .95rem; margin-top: 1rem; }
+
+.gate { position: fixed; inset: 0; z-index: 50; display: grid; align-content: center; justify-items: center; gap: .6rem; padding: 1rem; background: var(--ink); color: var(--chalk); text-align: center; overflow: hidden auto; transition: opacity .9s steps(9), filter .9s steps(9); }
+.gate.leaving { opacity: 0; filter: contrast(2.4); pointer-events: none; }
+.gate h1 { margin: 0; font-family: 'Redaction Torn', var(--display); font-size: clamp(3.5rem, 14vw, 10rem); position: relative; }
+.gate-shard { position: absolute; width: min(46rem, 110vw); right: -12rem; top: -10rem; opacity: .85; }
+.gate-eye { width: min(16rem, 52vw); aspect-ratio: 1; position: relative; }
+.gate-enter { position: relative; font: 400 1.6rem var(--machine); background: var(--acid); color: var(--ink); border: 0; padding: .6rem 1.8rem; clip-path: polygon(2% 0, 100% 8%, 97% 100%, 0 90%); }
+.gate-enter:hover { background: var(--chalk); }
+.gate-warning, .gate-status, .gate-bytes { margin: 0; font-family: var(--machine); position: relative; }
+.gate progress { width: min(30rem, 80vw); height: 1rem; accent-color: var(--acid); }
+.gate .gate-button { position: relative; }
+.gate-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; }
+.gate.playing > :not(video, .gate-button) { display: none; }
+.gate.playing .gate-button { position: absolute; right: 1rem; bottom: 1rem; }
+
+.interrupt { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 45; pointer-events: none; image-rendering: pixelated; }
+#faults { position: fixed; z-index: 90; left: 0; right: 0; top: 0; margin: 0; padding: .5rem 4.5rem; list-style: none; background: var(--flare); color: var(--ink); font: 700 .95rem var(--written); max-height: 30vh; overflow: auto; }
+.perf-warning { position: fixed; z-index: 55; top: 4.5rem; right: 1rem; max-width: 20rem; padding: 1rem; background: var(--chalk); color: var(--ink); border: 3px solid var(--flare); }
+.perf-warning button { margin-right: .6rem; }

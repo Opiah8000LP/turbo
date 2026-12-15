@@ -1,0 +1,5 @@
+First entry
+Talk about whatever is on your mind.
+
+Each blank line starts a new paragraph. Replace this file, or add more files
+named like YYYY-MM-DD-some-title.txt.

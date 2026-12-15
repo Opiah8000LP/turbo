@@ -1,0 +1,16 @@
+{
+  "analytics": true,
+  "respectDoNotTrack": true,
+  "uploadsRemembered": false,
+  "neverPublish": [
+    "full legal name",
+    "address or precise location",
+    "phone number",
+    "personal email",
+    "school or workplace",
+    "schedules",
+    "private conversations",
+    "documents",
+    "credentials"
+  ]
+}

@@ -1,0 +1,68 @@
+/* Type: Redaction (photocopy serif) for names, Archivo for reading,
+   DotGothic16 for machine labels, Courier Prime for anything written down. */
+@font-face { font-family: 'Redaction'; src: url('../assets/typography/redaction.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Redaction'; src: url('../assets/typography/redaction-italic.woff2') format('woff2'); font-style: italic; font-display: swap; }
+@font-face { font-family: 'Redaction'; src: url('../assets/typography/redaction-bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Redaction Torn'; src: url('../assets/typography/redaction-degraded.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Archivo'; src: url('../assets/typography/archivo.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: 'DotGothic16'; src: url('../assets/typography/dotgothic16-latin.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+2190-21FF; }
+@font-face { font-family: 'DotGothic16'; src: url('../assets/typography/dotgothic16-japanese.woff2') format('woff2'); font-display: swap; unicode-range: U+3000-30FF, U+4E00-9FFF, U+FF00-FFEF; }
+@font-face { font-family: 'Courier Prime'; src: url('../assets/typography/courier-prime.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Courier Prime'; src: url('../assets/typography/courier-prime-bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Figtree'; src: url('../assets/typography/figtree.woff2') format('woff2'); font-weight: 300 900; font-display: swap; }
+
+:root {
+  --ink: #0a0a0c;      /* type and hairlines */
+  --chalk: #eeeee8;    /* drafting paper */
+  --acid: #7dfa2c;     /* the screen */
+  --ultra: #2a1fd6;    /* things you can press, on paper */
+  --lilac: #8c87f2;    /* music and memory */
+  --teal: #0b8c8a;     /* splinters */
+  --flare: #f5260f;    /* arrows, warnings, misses */
+  --display: 'Redaction', Georgia, serif;
+  --read: 'Archivo', Arial, sans-serif;
+  --machine: 'DotGothic16', monospace;
+  --written: 'Courier Prime', 'Courier New', monospace;
+  --deck-height: 5.5rem;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; background: var(--chalk); color: var(--ink); font: 400 1.0625rem/1.55 var(--read); overflow-x: clip; }
+body::after { content: ''; position: fixed; inset: 0; z-index: 60; pointer-events: none; background: url('../assets/textures/grain.png'); opacity: .5; }
+main { position: relative; outline: none; }
+img { max-width: 100%; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1; margin: 0 0 .5em; text-wrap: balance; }
+h1 { font-size: clamp(3.4rem, 11vw, 9rem); letter-spacing: -.02em; }
+h2 { font-size: clamp(1.5rem, 2.6vw, 2.2rem); }
+h3 { font-size: 1.3rem; }
+p { margin: 0 0 1em; }
+ul, ol { padding-left: 1.1em; }
+a { color: inherit; text-underline-offset: .18em; }
+button, input, select { font: inherit; color: inherit; }
+button, label[for], select, .switch { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--flare); outline-offset: 3px; box-shadow: 0 0 0 5px var(--chalk); }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+input[type='file'].visually-hidden:focus-visible + * { outline: 3px solid var(--flare); }
+
+.icon { display: inline-block; width: 1.15em; height: 1.15em; flex: none; background: currentColor; vertical-align: -.2em; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+.icon-button { display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem; padding: 0; background: transparent; border: 0; }
+.icon-button:hover { background: var(--acid); color: var(--ink); }
+.icon-button:disabled { opacity: .35; cursor: default; }
+
+/* Ordinary buttons look like a cut label with a hard offset edge. */
+.big-play, .launch, .desk button, .stickers > button, .jack button, .listen, .older, .gate-button, .perf-warning button, .system-clear {
+  display: inline-flex; align-items: center; gap: .5em; padding: .5em .9em; border: 2px solid var(--ink); background: var(--chalk); color: var(--ink);
+  font-family: var(--machine); clip-path: polygon(0 0, 100% 4%, 98% 100%, 1% 94%);
+}
+.big-play:hover, .launch:hover, .desk button:hover, .stickers > button:hover, .jack button:hover, .listen:hover, .older:hover, .gate-button:hover, .perf-warning button:hover, .system-clear:hover { background: var(--acid); }
+
+.jp { font-family: var(--machine); letter-spacing: .3em; }
+.page { overflow-x: clip; padding: 5rem clamp(1rem, 4vw, 4rem) calc(var(--deck-height) + 11rem); }
+.page-head p { font-family: var(--machine); font-size: 1.1rem; }
+
+html[data-still] *, html[data-still] *::before, html[data-still] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+html[data-lite] body::after { display: none; }
+h1[tabindex='-1']:focus { outline: none; box-shadow: none; }
+.page-head h1 { margin-bottom: .12em; }

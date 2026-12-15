@@ -1,0 +1,43 @@
+{
+  "title": "Interests",
+  "heading": "Interests",
+  "kicker": "Things that take up the hours",
+  "flyers": [
+    {
+      "id": "music",
+      "heading": "Music",
+      "tag": "loud",
+      "body": "Talk about the music you live in."
+    },
+    {
+      "id": "games",
+      "heading": "Games",
+      "tag": "one more run",
+      "body": "Talk about games you keep going back to."
+    },
+    {
+      "id": "art",
+      "heading": "Art & design",
+      "tag": "cut / paste",
+      "body": "Talk about art and design you love."
+    },
+    {
+      "id": "technology",
+      "heading": "Technology",
+      "tag": "unscrew it",
+      "body": "Talk about technology that interests you."
+    },
+    {
+      "id": "internet",
+      "heading": "Internet culture",
+      "tag": "seen at 3am",
+      "body": "Talk about internet culture you grew up around."
+    },
+    {
+      "id": "other",
+      "heading": "Other hobbies",
+      "tag": "misc.",
+      "body": "Talk about your other hobbies."
+    }
+  ]
+}

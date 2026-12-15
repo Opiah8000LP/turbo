@@ -1,0 +1,38 @@
+{
+  "title": "Introduction",
+  "kicker": "自己紹介",
+  "heading": "RDweeb",
+  "subheading": "A total dweeb, filed under miscellaneous.",
+  "who": {
+    "heading": "Who is this",
+    "body": "Talk about who RDweeb is."
+  },
+  "what": {
+    "heading": "What is this place",
+    "body": "Talk about what this website represents."
+  },
+  "expect": {
+    "heading": "What you get",
+    "body": "Talk about what visitors can expect."
+  },
+  "personality": {
+    "heading": "House manners",
+    "body": "Talk about the personality of this site."
+  },
+  "known": {
+    "heading": "Known facts",
+    "items": [
+      "Speaks Russian.",
+      "Draw no conclusions from that.",
+      "Talk about one harmless fact."
+    ]
+  },
+  "exits": [
+    "about",
+    "music",
+    "interact"
+  ],
+  "splinterAlt": "A teal splinter star",
+  "towerAlt": "A tower built from broken mouse cursors",
+  "cloudAlt": "A photocopied cloud"
+}

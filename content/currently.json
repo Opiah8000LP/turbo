@@ -1,0 +1,41 @@
+{
+  "title": "Currently",
+  "heading": "Currently",
+  "kicker": "Out of date the moment it's written.",
+  "updatedLabel": "Last touched",
+  "updated": "Put a date here",
+  "working": {
+    "heading": "What I'm working on",
+    "items": [
+      {
+        "name": "Project slot one",
+        "progress": 60,
+        "body": "Talk about what you are working on."
+      },
+      {
+        "name": "Project slot two",
+        "progress": 15,
+        "body": "Talk about the other thing."
+      }
+    ]
+  },
+  "slots": [
+    {
+      "heading": "On the headphones",
+      "body": "Talk about what you are listening to."
+    },
+    {
+      "heading": "On the screen",
+      "body": "Talk about what you are playing or watching."
+    },
+    {
+      "heading": "Stuck in my head",
+      "body": "Talk about what you keep thinking about."
+    },
+    {
+      "heading": "Avoiding",
+      "body": "Talk about what you are putting off."
+    }
+  ],
+  "progressLabel": "{value} percent done"
+}

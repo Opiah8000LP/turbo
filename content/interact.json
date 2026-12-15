@@ -1,0 +1,43 @@
+{
+  "title": "Interactive Zone",
+  "heading": "Interactive Zone",
+  "kicker": "Everything here does something.",
+  "gameHeading": "Rhyme Game",
+  "bot": {
+    "heading": "Support desk",
+    "body": "File a ticket with MOCK BOT. It will not help.",
+    "label": "Your problem",
+    "placeholder": "Describe your problem",
+    "send": "Send",
+    "ticket": "Ticket {number}",
+    "you": "You",
+    "it": "MOCK BOT",
+    "quickLabel": "Common problems",
+    "quick": [
+      "It's broken",
+      "I'm bored",
+      "Say something nice",
+      "Who is RDweeb?",
+      "What's this song?"
+    ]
+  },
+  "stickers": {
+    "heading": "Sticker table",
+    "body": "Drag them around. Arrow keys work too.",
+    "reset": "Sweep the table",
+    "add": "Add another",
+    "label": "Sticker {number}"
+  },
+  "censor": {
+    "heading": "Censor booth",
+    "body": "Type something rude. It gets cleaned up, loudly.",
+    "label": "Your sentence",
+    "placeholder": "type something",
+    "output": "Cleaned version"
+  },
+  "player": {
+    "heading": "Music player",
+    "body": "The same deck that follows you around.",
+    "open": "Open the player"
+  }
+}

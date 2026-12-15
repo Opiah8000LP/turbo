@@ -1,0 +1,83 @@
+/* ---- player deck ---- */
+.deck { position: fixed; z-index: 30; left: 0; bottom: 0; width: min(46rem, calc(100vw - 11rem)); color: var(--chalk); font-size: .95rem; }
+.deck-body { display: grid; grid-template-columns: 3.5rem minmax(6rem, 1fr) auto; grid-template-rows: auto auto; align-items: center; column-gap: .7rem; min-height: var(--deck-height); padding: .5rem .8rem .4rem .5rem; background: var(--ink); clip-path: polygon(0 6%, 97% 0, 100% 100%, 0 100%); }
+.deck-art { grid-row: 1 / 3; width: 3.5rem; height: 3.5rem; object-fit: cover; }
+.deck-now { margin: 0; min-width: 0; line-height: 1.2; }
+.deck-now > * { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deck-artist { font-family: var(--machine); color: var(--lilac); }
+.deck-buttons { display: flex; }
+.deck-buttons .icon-button { width: 2.2rem; }
+.deck-play { background: var(--acid); color: var(--ink); }
+.deck [aria-pressed='true'], .deck [data-mode='all'], .deck [data-mode='one'] { color: var(--acid); }
+.deck [data-mode='one'] { outline: 1px dashed var(--acid); outline-offset: -4px; }
+.deck .icon-button:hover { color: var(--ink); }
+.deck-progress { grid-column: 2; display: flex; align-items: center; gap: .5rem; min-width: 0; }
+.deck-seek { flex: 1; min-width: 0; accent-color: var(--acid); }
+.deck-time { font-family: var(--machine); min-width: 2.6rem; }
+.deck-loudness { grid-column: 3; display: flex; align-items: center; justify-content: space-between; }
+.deck-volume { width: 6rem; accent-color: var(--lilac); }
+.deck-list { position: absolute; right: 1.2rem; top: -2.2rem; background: var(--ink); color: var(--chalk); }
+.deck-status { position: absolute; bottom: 100%; left: .5rem; margin: 0; background: var(--flare); color: var(--ink); padding: 0 .5rem; }
+.deck-status:empty { display: none; }
+.deck-drawer { max-height: min(60vh, 30rem); overflow: auto; margin: 0 2rem 0 .5rem; padding: 1rem; background: var(--chalk); color: var(--ink); border: 3px solid var(--ink); }
+.deck-tracks { list-style: none; padding: 0; }
+.deck-tracks li { display: flex; align-items: center; gap: .2rem; border-bottom: 1px solid var(--ink); }
+.deck-tracks li[data-current] { background: var(--acid); }
+.deck-pick { flex: 1; display: flex; flex-direction: column; align-items: flex-start; min-width: 0; text-align: left; background: none; border: 0; padding: .35rem .3rem; overflow-wrap: anywhere; }
+.deck-pick small { font-family: var(--machine); }
+.deck-nudge { width: 2rem; height: 2rem; background: none; border: 0; }
+.deck-upload { display: inline-flex; gap: .4rem; align-items: center; border: 2px dashed var(--ink); padding: .4rem .8rem; font-family: var(--machine); }
+.deck-keep { display: flex; gap: .5rem; margin: .6rem 0; }
+.deck-note { font-size: .9rem; margin: 0; }
+
+/* ---- MOCK BOT ---- */
+.bot { display: flex; flex-direction: column; align-items: flex-end; gap: .2rem; }
+body > .bot { position: fixed; z-index: 31; right: .4rem; bottom: .3rem; pointer-events: none; }
+.bot > * { pointer-events: auto; }
+.bot-body { padding: 0; border: 0; background: none; }
+.bot-sprite { display: block; width: 6.5rem; height: auto; image-rendering: pixelated; }
+.bot-bubble { position: relative; max-width: min(19rem, 76vw); margin: 0 1.5rem .3rem 0; padding: .6rem .8rem; background: var(--chalk); color: var(--ink); border: 2px solid var(--ink); font: 400 1rem/1.4 var(--written); box-shadow: 5px 5px 0 var(--ultra); }
+.bot-bubble::after { content: ''; position: absolute; right: 1.2rem; top: 100%; border: .6rem solid transparent; border-top-color: var(--ink); border-bottom: 0; }
+.bot-bubble.singing { font-size: 1.15rem; font-weight: 700; }
+.bot-bubble small { display: block; font-weight: 400; }
+.sung.waiting { color: #76767c; }
+.sung.now { background: var(--acid); }
+.bot-hush { font: .8rem var(--machine); background: var(--ink); color: var(--chalk); border: 0; padding: .05rem .4rem; }
+.bot.hushed .bot-sprite { filter: grayscale(1); }
+
+.censor { display: inline-flex; gap: 1px; vertical-align: baseline; background: #000; padding: 0 2px; margin: 0 1px; line-height: 1.15; }
+.censor i { font: 700 1em var(--written); font-style: normal; min-width: .62em; text-align: center; }
+.censor i:nth-child(odd) { transform: translateY(-1px) rotate(-7deg); }
+.censor i:nth-child(even) { transform: translateY(1px) rotate(8deg); }
+
+/* ---- lyric screen ---- */
+.lyric-screen { position: relative; aspect-ratio: 16 / 9; background: #121212; border: 3px solid var(--ink); }
+.lyric-screen canvas { display: block; width: 100%; height: 100%; }
+.screen-message { position: absolute; inset: 0; margin: 0; display: grid; place-items: center; padding: 1rem; text-align: center; color: var(--chalk); font-family: var(--machine); }
+.screen-message:empty { display: none; }
+
+.viewer { max-width: 94vw; max-height: 92vh; padding: 1rem; border: 3px solid var(--ink); background: var(--chalk); }
+.viewer img { max-height: 70vh; display: block; margin: 0 auto; }
+.viewer::backdrop { background: rgb(10 10 12 / .85); }
+
+@media (max-width: 760px) {
+  :root { --deck-height: 7.4rem; }
+  .deck { width: 100%; }
+  .deck-body { grid-template-columns: 3rem minmax(0, 1fr) auto; clip-path: none; padding-bottom: max(.4rem, env(safe-area-inset-bottom)); }
+  .deck-art { grid-row: 1; width: 3rem; height: 3rem; }
+  .deck-buttons { grid-column: 1 / 4; grid-row: 3; justify-content: center; }
+  .deck-progress { grid-column: 1 / 4; }
+  .deck-loudness { grid-column: 3; grid-row: 1; }
+  .deck-volume { display: none; }
+  .deck-list { top: -2.3rem; left: .5rem; right: auto; }
+  .deck-drawer { margin: 0 .5rem 2.4rem; }
+  /* On a phone he stands on the deck and talks sideways, so he covers one strip, not the page. */
+  body > .bot { bottom: calc(var(--deck-height) - .2rem); right: .2rem; left: 3.6rem; display: grid; grid-template-columns: 1fr auto; align-items: end; justify-items: end; }
+  body > .bot .bot-bubble { grid-column: 1; grid-row: 1; margin: 0 .2rem .4rem 0; font-size: .85rem; line-height: 1.3; padding: .35rem .5rem; max-width: 100%; box-shadow: 3px 3px 0 var(--ultra); }
+  body > .bot .bot-bubble::after { display: none; }
+  body > .bot .bot-body { grid-column: 2; grid-row: 1; }
+  body > .bot .bot-hush { grid-column: 2; grid-row: 1; align-self: start; translate: 0 -1rem; font-size: 0; width: 1.6rem; height: 1.6rem; }
+  body > .bot .bot-hush::after { content: '×'; font-size: 1.2rem; }
+  body > .bot.hushed .bot-hush::after { content: '+'; }
+  .bot-sprite { width: 3rem; }
+}

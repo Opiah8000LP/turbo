@@ -1,0 +1,81 @@
+{
+  "title": "Creative Work",
+  "heading": "Creative Work",
+  "kicker": "Light table",
+  "sections": [
+    {
+      "id": "art",
+      "heading": "Artwork",
+      "body": "Talk about your artwork."
+    },
+    {
+      "id": "editing",
+      "heading": "Editing",
+      "body": "Talk about your editing."
+    },
+    {
+      "id": "web",
+      "heading": "Web development",
+      "body": "Talk about web development, including this site."
+    },
+    {
+      "id": "experiments",
+      "heading": "Experiments",
+      "body": "Talk about your experiments."
+    }
+  ],
+  "showcaseHeading": "Selected frames",
+  "showcase": [
+    {
+      "title": "Creation one",
+      "note": "Talk about this creation.",
+      "image": "",
+      "alt": "Empty frame for creation one",
+      "url": ""
+    },
+    {
+      "title": "Creation two",
+      "note": "Talk about this creation.",
+      "image": "",
+      "alt": "Empty frame for creation two",
+      "url": ""
+    },
+    {
+      "title": "Creation three",
+      "note": "Talk about this creation.",
+      "image": "",
+      "alt": "Empty frame for creation three",
+      "url": ""
+    },
+    {
+      "title": "Creation four",
+      "note": "Talk about this creation.",
+      "image": "",
+      "alt": "Empty frame for creation four",
+      "url": ""
+    },
+    {
+      "title": "Creation five",
+      "note": "Talk about this creation.",
+      "image": "",
+      "alt": "Empty frame for creation five",
+      "url": ""
+    }
+  ],
+  "emptyFrame": "No image yet",
+  "open": "Open",
+  "unfinished": {
+    "heading": "Unfinished",
+    "stamp": "not done",
+    "items": [
+      {
+        "title": "Unfinished thing A",
+        "note": "Talk about why it stalled."
+      },
+      {
+        "title": "Unfinished thing B",
+        "note": "Talk about what is left."
+      }
+    ]
+  }
+}
